@@ -1,17 +1,19 @@
 Downloads are on the [Releases](https://github.com/scryptofoundation/sparrow-scrypt/releases) page.
 
-| System | File |
-| --- | --- |
-| Windows 10 and 11, x64 | `Sparrow-Scrypt-2.5.7.zip` |
-| Linux x64 | `sparrowscryptwallet-2.5.7-x86_64.tar.gz` |
-| macOS 11 or later, Apple Silicon | `Sparrow-Scrypt-2.5.7-macos-aarch64.zip` |
-| macOS 11 or later, Intel | `Sparrow-Scrypt-2.5.7-macos-x86_64.zip` |
+| System | Installer | Portable |
+| --- | --- | --- |
+| Windows 10 and 11, x64 | `Sparrow-Scrypt-2.5.7.msi` | `Sparrow-Scrypt-2.5.7.zip` |
+| Linux x64 (Debian, Ubuntu) | `sparrowscryptwallet_2.5.7-1_amd64.deb` | `sparrowscryptwallet-2.5.7-x86_64.tar.gz` |
+| macOS 11 or later, Apple Silicon | | `Sparrow-Scrypt-2.5.7-macos-aarch64.zip` |
+| macOS 11 or later, Intel | | `Sparrow-Scrypt-2.5.7-macos-x86_64.zip` |
+
+The Android app is a separate download: [Sparrow-Scrypt Mobile](https://github.com/scryptofoundation/sparrow-scrypt-mobile/releases).
 
 ## Check the download
 
 Each release has a `SHA256SUMS.txt`. Compare your file's checksum with the line for it:
 
-- Windows (PowerShell): `Get-FileHash .\Sparrow-Scrypt-2.5.7.zip`
+- Windows (PowerShell): `Get-FileHash .\Sparrow-Scrypt-2.5.7.msi`
 - macOS: `shasum -a 256 Sparrow-Scrypt-2.5.7-macos-aarch64.zip`
 - Linux: `sha256sum sparrowscryptwallet-2.5.7-x86_64.tar.gz`
 
@@ -19,13 +21,9 @@ If they differ, don't run the file.
 
 ## Open the app
 
-The builds are not code-signed yet, so each system warns the first time.
-
-- **Windows:** unzip and run `Sparrow-Scrypt\Sparrow-Scrypt.exe`. If SmartScreen stops it, choose More info, then Run anyway.
-- **macOS:** unzip and move `Sparrow-Scrypt.app` to Applications. The app is not notarized, so macOS blocks it until you clear the download flag once in Terminal:
-  `xattr -dr com.apple.quarantine /Applications/Sparrow-Scrypt.app`
-  Then open it as usual.
-- **Linux:** extract and run `Sparrow-Scrypt/bin/sparrow`.
+- **macOS:** unzip, move `Sparrow-Scrypt.app` to Applications and open it. Since beta 3 the app is signed with a Developer ID (EquipNexus LLC) and notarized by Apple, so macOS opens it without a warning.
+- **Windows:** run the `.msi` installer, or unzip the portable build and run `Sparrow-Scrypt\Sparrow-Scrypt.exe`. The Windows builds are not code-signed yet: if SmartScreen stops it, choose More info, then Run anyway.
+- **Linux:** install the `.deb` with `sudo apt install ./sparrowscryptwallet_2.5.7-1_amd64.deb` and start Sparrow-Scrypt from your app menu, or extract the portable build and run `Sparrow-Scrypt/bin/sparrow`.
 
 ## Where your data lives
 
