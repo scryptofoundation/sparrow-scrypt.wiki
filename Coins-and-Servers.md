@@ -1,0 +1,41 @@
+## The coins
+
+| Coin | Ticker | Script types | Extras |
+| --- | --- | --- | --- |
+| Litecoin | LTC | Legacy, Nested and Native Segwit, Taproot | [[Litecoin MWEB]], [[Inscriptions]] and runes, LitVM on testnet |
+| Dogecoin | DOGE | Legacy | Inscriptions (view and send) |
+| Pepecoin | PEP | Legacy | Inscriptions (view and send) |
+| Junkcoin | JKC | Legacy | Inscriptions through your own server |
+| Bellscoin | BELLS | Legacy, Native Segwit | Inscriptions (view and send) |
+| Luckycoin | LKY | Legacy | |
+| Dingocoin | DINGO | Legacy | |
+
+## Public servers
+
+With Server set to Public Server, each coin connects to one of these.
+
+| Coin | Mainnet | Testnet |
+| --- | --- | --- |
+| Litecoin | Electrum: ltc.aftrek.org, electrum-ltc.bysh.me, electrum1.cipig.net, backup.electrum-ltc.org, l.fem.sh, fallacy.fiatfaucet.com, electrum.jhoenicke.de, electrum.jochen-hoenicke.de, electrum.petrkr.net, ltc.rentonisk.com, electrum.ltc.xurious.com | Electrum: electrum-ltc.bysh.me, electrum.ltc.xurious.com |
+| Dogecoin | Electrum: doge.electrum1.cipig.net, doge.electrum2.cipig.net, dogecoin.stackwallet.com, doge.aftrek.org | None |
+| Dingocoin | Electrum: seed1.dingocoin.com, seed3.dingocoin.com, elecx2.kmsoftware.org | None |
+| Pepecoin | Esplora: peppool.space | Esplora: pepe-testnet-api.nintondo.io |
+| Junkcoin | Esplora: junk-api.s3na.xyz, explorer.junk-coin.com (read only, cannot broadcast) | Esplora: jkc-testnet-api.s3na.xyz |
+| Luckycoin | Esplora: luckyscan.org | None |
+| Bellscoin | Esplora: api.nintondo.io | None |
+
+A public server sees your addresses and balance. For privacy, use your own.
+
+## Your own server
+
+Settings > Server takes, per coin:
+
+- a Litecoin Core node (Litecoin only),
+- an Electrum server (ElectrumX, Fulcrum or electrs), or
+- an Esplora API.
+
+Each coin keeps its own setting, so Litecoin can use your node while Pepecoin uses the public server. Tor and proxies work for every connection.
+
+## Inscription servers
+
+Settings > Server > Inscriptions: Off, Public or Custom. Public reads ordinalslite.com for Litecoin and Nintondo for Dogecoin, Pepecoin and Bellscoin. Junkcoin needs your own ord-junkcoin server.
