@@ -7,8 +7,12 @@
 | Pepecoin | PEP | Legacy | Inscriptions (view and send) |
 | Junkcoin | JKC | Legacy | Inscriptions through your own server |
 | Bellscoin | BELLS | Legacy, Native Segwit | Inscriptions (view and send) |
-| Luckycoin | LKY | Legacy | |
+| Luckycoin | LKY | Legacy | Software keystores and smart cards only: hardware wallets cannot sign Luckycoin (see below) |
 | Dingocoin | DINGO | Legacy | |
+
+## Luckycoin signatures
+
+Since block 276500, Luckycoin nodes require a chain id in every signature. Sparrow-Scrypt signs Luckycoin that way from 2.5.7 beta 4 on; earlier betas did not, so their Luckycoin sends were refused. USB and air-gapped hardware wallets work the signature out themselves by Bitcoin's rule, so they cannot sign Luckycoin: the app stops with a message instead. Smart cards (Satochip, Keycard, Tapsigner) sign what the app works out, so they can.
 
 ## Public servers
 
@@ -38,4 +42,4 @@ Each coin keeps its own setting, so Litecoin can use your node while Pepecoin us
 
 ## Inscription servers
 
-Settings > Server > Inscriptions: Off, Public or Custom. Public reads ordinalslite.com for Litecoin and Nintondo for Dogecoin, Pepecoin and Bellscoin. Junkcoin needs your own ord-junkcoin server.
+Settings > Server > Inscriptions: Off, Public or Custom. Public reads ordinalslite.com for Litecoin and Nintondo for Dogecoin, Pepecoin and Bellscoin. Junkcoin needs your own ord-junkcoin server. For your own Litecoin indexer, see [[Inscriptions]].
