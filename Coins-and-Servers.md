@@ -7,12 +7,14 @@
 | Pepecoin | PEP | Legacy | Inscriptions (view, send, Doginals mint), PRC-20 balances |
 | Junkcoin | JKC | Legacy | Inscriptions (view, send, Doginals mint) with your own server or Built-in; junk-20 and junes balances with your own ord-junkcoin server |
 | Bellscoin | BELLS | Legacy, Native Segwit | Inscriptions (view, send, mint), BEL-20 balances |
-| Luckycoin | LKY | Legacy | Software keystores and smart cards only: hardware wallets cannot sign Luckycoin (see below) |
+| Luckycoin | LKY | Legacy | Software keystores, smart cards, or the phone app in air-gapped mode: hardware wallets cannot sign Luckycoin (see below) |
 | Dingocoin | DINGO | Legacy | |
 
 ## Luckycoin signatures
 
 Since block 276500, Luckycoin nodes require a chain id in every signature. Sparrow-Scrypt signs Luckycoin that way from 2.5.7 beta 4 on; earlier betas did not, so their Luckycoin sends were refused. USB and air-gapped hardware wallets work the signature out themselves by Bitcoin's rule, so they cannot sign Luckycoin: the app stops with a message instead. Smart cards (Satochip, Keycard, Tapsigner) sign what the app works out, so they can.
+
+To keep a Luckycoin seed off the computer, use [Sparrow-Scrypt Mobile](https://github.com/scryptofoundation/sparrow-scrypt-mobile) in air-gapped mode on a spare phone: it signs Luckycoin with the chain id (from 0.17.0 beta 3 on), and the desktop passes the transaction to it and takes it back by QR code.
 
 ## Public servers
 
