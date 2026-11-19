@@ -2,11 +2,11 @@
 
 | Coin | Ticker | Script types | Extras |
 | --- | --- | --- | --- |
-| Litecoin | LTC | Legacy, Nested and Native Segwit, Taproot | [[Litecoin MWEB]], [[Inscriptions]] and runes, LitVM on testnet |
-| Dogecoin | DOGE | Legacy | Inscriptions (view and send) |
-| Pepecoin | PEP | Legacy | Inscriptions (view and send) |
-| Junkcoin | JKC | Legacy | Inscriptions through your own server |
-| Bellscoin | BELLS | Legacy, Native Segwit | Inscriptions (view and send) |
+| Litecoin | LTC | Legacy, Nested and Native Segwit, Taproot | [[Litecoin MWEB]]; [[Inscriptions]], runes and LTC-20 balances on the mainnet base chain; LitVM (a test network for now: tokens and NFTs) |
+| Dogecoin | DOGE | Legacy | Inscriptions (view, send, Doginals mint), DRC-20 balances; coins carrying dunes held back |
+| Pepecoin | PEP | Legacy | Inscriptions (view, send, Doginals mint), PRC-20 balances |
+| Junkcoin | JKC | Legacy | Inscriptions (view, send, Doginals mint) with your own server or Built-in; junk-20 and junes balances with your own ord-junkcoin server |
+| Bellscoin | BELLS | Legacy, Native Segwit | Inscriptions (view, send, mint), BEL-20 balances |
 | Luckycoin | LKY | Legacy | Software keystores and smart cards only: hardware wallets cannot sign Luckycoin (see below) |
 | Dingocoin | DINGO | Legacy | |
 
@@ -42,4 +42,4 @@ Each coin keeps its own setting, so Litecoin can use your node while Pepecoin us
 
 ## Inscription servers
 
-Settings > Server > Inscriptions: Off, Public or Custom. Public reads ordinalslite.com for Litecoin and Nintondo for Dogecoin, Pepecoin and Bellscoin. Junkcoin needs your own ord-junkcoin server. For your own Litecoin indexer, see [[Inscriptions]].
+Settings > Server > Inscriptions: Public, Your own or Built-in. Public reads ordinalslite.com for Litecoin and Nintondo for Dogecoin, Pepecoin and Bellscoin. Junkcoin has no public indexer, so it uses your own ord-junkcoin server or Built-in. See [[Inscriptions]], including how to run your own Litecoin indexer.

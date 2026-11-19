@@ -17,4 +17,4 @@ Sparrow-Scrypt is a desktop wallet for the Scrypt coins: Litecoin, Dogecoin, Pep
 - [[Building from Source]]
 - [[Roadmap]]
 
-Current version: 2.5.7 beta 4. Downloads are on the [Releases](https://github.com/scryptofoundation/sparrow-scrypt/releases) page.
+Current version: 2.5.7 beta 5. Downloads are on the [Releases](https://github.com/scryptofoundation/sparrow-scrypt/releases) page.
